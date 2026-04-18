@@ -7,7 +7,7 @@
 import { app, BrowserWindow } from "electron";
 
 import { makeLinksOpenExternally } from "./utils/makeLinksOpenExternally";
-import { loadView } from "./vesktopStatic";
+import { loadView } from "./hobocordStatic";
 
 export async function createAboutWindow() {
     const height = 750;

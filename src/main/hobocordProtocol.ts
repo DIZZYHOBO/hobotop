@@ -6,8 +6,8 @@
 
 import { app, protocol } from "electron";
 
-import { handleVesktopAssetsProtocol } from "./userAssets";
-import { handleVesktopStaticProtocol } from "./vesktopStatic";
+import { handleHobocordAssetsProtocol } from "./userAssets";
+import { handleHobocordStaticProtocol } from "./hobocordStatic";
 
 app.whenReady().then(() => {
     protocol.handle("vesktop", async req => {
@@ -15,9 +15,9 @@ app.whenReady().then(() => {
 
         switch (url.hostname) {
             case "assets":
-                return handleVesktopAssetsProtocol(url.pathname, req);
+                return handleHobocordAssetsProtocol(url.pathname, req);
             case "static":
-                return handleVesktopStaticProtocol(url.pathname, req);
+                return handleHobocordStaticProtocol(url.pathname, req);
             default:
                 return new Response(null, { status: 404 });
         }

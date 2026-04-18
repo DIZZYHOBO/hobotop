@@ -7,16 +7,16 @@
 import { useState } from "@vencord/types/webpack/common";
 
 import { SettingsComponent } from "./Settings";
-import { VesktopSettingsSwitch } from "./VesktopSettingsSwitch";
+import { HobocordSettingsSwitch } from "./HobocordSettingsSwitch";
 
 export const AutoStartToggle: SettingsComponent = ({ settings }) => {
     const [autoStartEnabled, setAutoStartEnabled] = useState(VesktopNative.autostart.isEnabled());
 
     return (
         <>
-            <VesktopSettingsSwitch
+            <HobocordSettingsSwitch
                 title="Start With System"
-                description="Automatically start Vesktop on computer start-up"
+                description="Automatically start Hobocord on computer start-up"
                 value={autoStartEnabled}
                 onChange={async v => {
                     await VesktopNative.autostart[v ? "enable" : "disable"]();
@@ -24,9 +24,9 @@ export const AutoStartToggle: SettingsComponent = ({ settings }) => {
                 }}
             />
 
-            <VesktopSettingsSwitch
+            <HobocordSettingsSwitch
                 title="Auto Start Minimized"
-                description={"Start Vesktop minimized when starting with system"}
+                description={"Start Hobocord minimized when starting with system"}
                 value={settings.autoStartMinimized ?? false}
                 onChange={v => (settings.autoStartMinimized = v)}
                 disabled={!autoStartEnabled}
