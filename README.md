@@ -1,6 +1,6 @@
-# Vesktop
+# Hobocord
 
-Vesktop is a custom Discord desktop app
+Hobocord is a custom Discord desktop app
 
 **Main features**:
 - Vencord preinstalled
@@ -10,10 +10,10 @@ Vesktop is a custom Discord desktop app
 
 **Not yet supported**:
 - Global Keybinds
-- see the [Roadmap](https://github.com/Vencord/Vesktop/issues/324)
+- see the [Roadmap](https://github.com/Vencord/Hobocord/issues/324)
 
-![](https://github.com/Vencord/Vesktop/assets/45497981/8608a899-96a9-4027-9725-2cb02ba189fd)
-![](https://github.com/Vencord/Vesktop/assets/45497981/8701e5de-52c4-4346-a990-719cb971642e)
+![](https://github.com/Vencord/Hobocord/assets/45497981/8608a899-96a9-4027-9725-2cb02ba189fd)
+![](https://github.com/Vencord/Hobocord/assets/45497981/8701e5de-52c4-4346-a990-719cb971642e)
 
 ## Installing
 
@@ -29,8 +29,8 @@ You need to have the following dependencies installed:
 Packaging will create builds in the dist/ folder
 
 ```sh
-git clone https://github.com/Vencord/Vesktop
-cd Vesktop
+git clone https://github.com/Vencord/Hobocord
+cd Hobocord
 
 # Install Dependencies
 pnpm i
@@ -48,13 +48,13 @@ pnpm package --linux pacman
 pnpm package:dir
 ```
 
-## Building LibVesktop from Source
+## Building LibHobocord from Source
 
-This is a small C++ helper library Vesktop uses on Linux to emit D-Bus events. By default, prebuilt binaries for x64 and arm64 are used.
+This is a small C++ helper library Hobocord uses on Linux to emit D-Bus events. By default, prebuilt binaries for x64 and arm64 are used.
 
 If you want to build it from source:
 1. Install build dependencies:
     - Debian/Ubuntu: `apt install build-essential python3 curl pkg-config libglib2.0-dev`
     - Fedora: `dnf install @c-development @development-tools python3 curl pkgconf-pkg-config glib2-devel`
 2. Run `pnpm buildLibVesktop`
-3. From now on, building Vesktop will use your own build
+3. From now on, building Hobocord will use your own build

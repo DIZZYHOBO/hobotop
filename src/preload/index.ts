@@ -7,7 +7,7 @@
 import { contextBridge, ipcRenderer, webFrame } from "electron/renderer";
 
 import { IpcEvents } from "../shared/IpcEvents";
-import { VesktopNative } from "./VesktopNative";
+import { VesktopNative } from "./HobocordNative";
 
 contextBridge.exposeInMainWorld("VesktopNative", VesktopNative);
 

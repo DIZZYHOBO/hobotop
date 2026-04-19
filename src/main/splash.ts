@@ -9,7 +9,7 @@ import { join } from "path";
 import { SplashProps } from "shared/browserWinProperties";
 
 import { Settings } from "./settings";
-import { loadView } from "./vesktopStatic";
+import { loadView } from "./hobocordStatic";
 
 let splash: BrowserWindow | undefined;
 

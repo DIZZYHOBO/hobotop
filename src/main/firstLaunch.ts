@@ -15,7 +15,7 @@ import { DATA_DIR } from "./constants";
 import { createWindows } from "./mainWindow";
 import { Settings, State } from "./settings";
 import { makeLinksOpenExternally } from "./utils/makeLinksOpenExternally";
-import { loadView } from "./vesktopStatic";
+import { loadView } from "./hobocordStatic";
 
 interface Data {
     discordBranch: "stable" | "canary" | "ptb";

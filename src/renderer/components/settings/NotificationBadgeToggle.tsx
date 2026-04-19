@@ -7,11 +7,11 @@
 import { setBadge } from "renderer/appBadge";
 
 import { SettingsComponent } from "./Settings";
-import { VesktopSettingsSwitch } from "./VesktopSettingsSwitch";
+import { HobocordSettingsSwitch } from "./HobocordSettingsSwitch";
 
 export const NotificationBadgeToggle: SettingsComponent = ({ settings }) => {
     return (
-        <VesktopSettingsSwitch
+        <HobocordSettingsSwitch
             title="Notification Badge"
             description="Show mention badge on the app icon"
             value={settings.appBadge ?? true}

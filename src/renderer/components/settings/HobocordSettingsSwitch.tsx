@@ -9,6 +9,6 @@ import type { ComponentProps } from "react";
 
 import { cl } from "./Settings";
 
-export function VesktopSettingsSwitch(props: ComponentProps<typeof FormSwitch>) {
+export function HobocordSettingsSwitch(props: ComponentProps<typeof FormSwitch>) {
     return <FormSwitch {...props} hideBorder className={cl("switch")} />;
 }

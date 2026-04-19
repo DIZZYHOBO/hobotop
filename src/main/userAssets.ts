@@ -41,7 +41,7 @@ export async function resolveAssetPath(asset: UserAssetType) {
     return join(STATIC_DIR, DEFAULT_ASSETS[asset]);
 }
 
-export async function handleVesktopAssetsProtocol(path: string, req: Request) {
+export async function handleHobocordAssetsProtocol(path: string, req: Request) {
     const asset = path.slice(1);
 
     // @ts-expect-error dumb types
